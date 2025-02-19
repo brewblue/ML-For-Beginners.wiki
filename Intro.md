@@ -21,7 +21,46 @@ We do not want to amplify human bias
 - Decide if AI is the right approach of your problem: 
   - the problem can't be defined by precise rules &
   -  you can get extensive data that contains the solution
-- Train your model
+- From preparation to production
 
-<img width="661" alt="image" src="https://github.com/user-attachments/assets/8d63b6c8-9d48-407a-a7ad-4a6c7aa17d90" />
+<img width="665" alt="image" src="https://github.com/user-attachments/assets/bddb9859-78a6-48c1-955b-447cfa253654" />
+
+
+1. Data Collection and Preparation
+   - First, you gather relevant data for your problem
+   - Clean the data by handling missing values, outliers, and inconsistencies
+   - Split the data into two or three sets:
+     * Training set (typically 70-80% of data)
+     * Validation set (optional, 10-15%)
+     * Test set (20-30%)
+
+2. Feature Engineering
+   - Select relevant features (variables) that will help predict your target
+   - Transform features through:
+     * Scaling (normalizing numbers to similar ranges)
+     * Encoding categorical variables
+     * Creating new features from existing ones
+
+3. Model Selection
+   - Choose an algorithm based on your problem type:
+     * Classification (predicting categories)
+     * Regression (predicting continuous values)
+     * Clustering (grouping similar items)
+
+4. Training Process
+   - The model learns patterns from the training data
+   - It works by:
+     * Making predictions on training data
+     * Calculating error using a loss function
+     * Adjusting its parameters to minimize the error
+     * Repeating this process (iterations/epochs)
+
+5. Validation
+   - Test the model on validation data
+   - Tune hyperparameters (model settings)
+   - Check for overfitting (when model performs well on training but poorly on new data)
+
+6. Evaluation
+   - Test final model performance on the test set
+   - Use appropriate metrics (accuracy, precision, recall for classification; MSE, MAE for regression)
 
