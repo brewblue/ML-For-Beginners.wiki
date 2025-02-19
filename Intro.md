@@ -64,3 +64,5 @@ We do not want to amplify human bias
    - Test final model performance on the test set
    - Use appropriate metrics (accuracy, precision, recall for classification; MSE, MAE for regression)
 
+
+<img width="675" alt="image" src="https://github.com/user-attachments/assets/64f4665a-cc50-41bd-9714-402ca6f3e786" />
