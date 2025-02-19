@@ -22,8 +22,6 @@ We do not want to amplify human bias
   - the problem can't be defined by precise rules &
   -  you can get extensive data that contains the solution
 - Train your model
-<img width="574" alt="image" src="https://github.com/user-attachments/assets/aad82c28-133a-4afb-ab67-e7ec078e3504" />
 
-
-
+<img width="661" alt="image" src="https://github.com/user-attachments/assets/8d63b6c8-9d48-407a-a7ad-4a6c7aa17d90" />
 
